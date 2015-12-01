@@ -3,3 +3,4 @@ Welcome to the roboPi wiki!
 **Based on:**
 * http://www.sistemasorp.es/2013/03/23/televigilancia-con-un-coche-rc-arduino-y-la-raspberry-pi/
 * http://www.hackplayers.com/2013/12/construye-tu-propio-rover-teledirigido-con-rpi-webiopi.html
+* https://github.com/larics/nao-xo/blob/master/nao_xo.py
