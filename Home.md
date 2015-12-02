@@ -9,3 +9,4 @@ Welcome to the roboPi wiki!
 * http://itech.fgcu.edu/faculty/zalewski/projects/files/HughesWorkingWithNaoZV7.pdf
 * http://wiki.ros.org/nao_driver
 * https://github.com/khrvati/nao-object-gesture
+* http://cs.mtech.edu/main/index.php/component/content/article/45-surf2014-shownao/260-simulated-robot-overview
