@@ -8,3 +8,4 @@ Welcome to the roboPi wiki!
 * https://github.com/BerlinUnited/SimSpark-SPL
 * http://itech.fgcu.edu/faculty/zalewski/projects/files/HughesWorkingWithNaoZV7.pdf
 * http://wiki.ros.org/nao_driver
+* https://github.com/khrvati/nao-object-gesture
