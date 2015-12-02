@@ -6,3 +6,5 @@ Welcome to the roboPi wiki!
 * https://github.com/larics/nao-xo/blob/master/nao_xo.py
 * https://github.com/RoboCup-SSL/ssl-vision
 * https://github.com/BerlinUnited/SimSpark-SPL
+* http://itech.fgcu.edu/faculty/zalewski/projects/files/HughesWorkingWithNaoZV7.pdf
+* http://wiki.ros.org/nao_driver
