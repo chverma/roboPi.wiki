@@ -11,3 +11,4 @@ Welcome to the roboPi wiki!
 * https://github.com/khrvati/nao-object-gesture
 * http://cs.mtech.edu/main/index.php/component/content/article/45-surf2014-shownao/260-simulated-robot-overview
 * https://geekytheory.com/video-streaming-live-con-raspberrypi-y-playstation-eye/
+* http://blog.miguelgrinberg.com/post/stream-video-from-the-raspberry-pi-camera-to-web-browsers-even-on-ios-and-android
